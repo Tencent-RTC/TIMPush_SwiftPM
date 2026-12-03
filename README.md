@@ -26,7 +26,7 @@ If you use a Notification Service Extension, also add `TIMPush_SwiftPM` to the e
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Tencent-RTC/TIMPush_SwiftPM.git", from: "9.1.7824")
+    .package(url: "https://github.com/Tencent-RTC/TIMPush_SwiftPM.git", from: "9.1.7840")
 ],
 targets: [
     .target(name: "YourTarget", dependencies: [
@@ -53,7 +53,7 @@ Objective-C:
 
 ## Versioning
 
-Versions match the IM SDK version, for example `9.1.7824`.
+Versions match the IM SDK version, for example `9.1.7840`.
 
 ## Documentation
 

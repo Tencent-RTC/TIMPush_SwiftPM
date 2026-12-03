@@ -26,7 +26,7 @@ https://github.com/Tencent-RTC/TIMPush_SwiftPM.git
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Tencent-RTC/TIMPush_SwiftPM.git", from: "9.1.7824")
+    .package(url: "https://github.com/Tencent-RTC/TIMPush_SwiftPM.git", from: "9.1.7840")
 ],
 targets: [
     .target(name: "YourTarget", dependencies: [
@@ -53,7 +53,7 @@ Objective-C：
 
 ## 版本
 
-版本号与 IM SDK 保持一致，例如 `9.1.7824`。
+版本号与 IM SDK 保持一致，例如 `9.1.7840`。
 
 ## 文档
 
