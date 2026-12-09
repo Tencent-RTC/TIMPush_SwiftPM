@@ -6,7 +6,7 @@
 
 ## 要求
 
-- iOS 14.0+
+- iOS 10.0+
 - 自动依赖 [Chat_SDK_SwiftPM](https://github.com/Tencent-RTC/Chat_SDK_SwiftPM)（IM SDK），无需单独添加
 
 ## 集成
@@ -26,7 +26,7 @@ https://github.com/Tencent-RTC/TIMPush_SwiftPM.git
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Tencent-RTC/TIMPush_SwiftPM.git", from: "9.1.7840")
+    .package(url: "https://github.com/Tencent-RTC/TIMPush_SwiftPM.git", from: "9.1.7841")
 ],
 targets: [
     .target(name: "YourTarget", dependencies: [
@@ -53,7 +53,7 @@ Objective-C：
 
 ## 版本
 
-版本号与 IM SDK 保持一致，例如 `9.1.7840`。
+版本号与 IM SDK 保持一致，例如 `9.1.7841`。
 
 ## 文档
 

@@ -5,13 +5,13 @@ import PackageDescription
 let package = Package(
     name: "TIMPush_SwiftPM",
     platforms: [
-        .iOS(.v14)
+        .iOS(.v10)
     ],
     products: [
         .library(name: "TIMPush_SwiftPM", targets: ["TIMPush_SwiftPM"])
     ],
     dependencies: [
-        .package(url: "https://github.com/Tencent-RTC/Chat_SDK_SwiftPM.git", from: "9.1.7834")
+        .package(url: "https://github.com/Tencent-RTC/Chat_SDK_SwiftPM.git", from: "9.1.7841")
     ],
     targets: [
         .binaryTarget(

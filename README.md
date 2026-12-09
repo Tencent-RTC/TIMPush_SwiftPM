@@ -6,7 +6,7 @@ Swift Package Manager distribution of **TIMPush**, the offline push plugin for T
 
 ## Requirements
 
-- iOS 14.0+
+- iOS 10.0+
 - The IM SDK ([Chat_SDK_SwiftPM](https://github.com/Tencent-RTC/Chat_SDK_SwiftPM)) is added automatically as a dependency. No need to add it separately.
 
 ## Installation
@@ -26,7 +26,7 @@ If you use a Notification Service Extension, also add `TIMPush_SwiftPM` to the e
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Tencent-RTC/TIMPush_SwiftPM.git", from: "9.1.7840")
+    .package(url: "https://github.com/Tencent-RTC/TIMPush_SwiftPM.git", from: "9.1.7841")
 ],
 targets: [
     .target(name: "YourTarget", dependencies: [
@@ -53,7 +53,7 @@ Objective-C:
 
 ## Versioning
 
-Versions match the IM SDK version, for example `9.1.7840`.
+Versions match the IM SDK version, for example `9.1.7841`.
 
 ## Documentation
 
